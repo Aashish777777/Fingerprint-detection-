@@ -1,0 +1,21 @@
+.chart-container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+}
+.stat-item {
+  text-align: center;
+  padding: 10px;
+  background: #e3f2fd;
+  border-radius: 8px;
+}
+@media (max-width: 768px) {
+  .stats { flex-direction: column; }
+}

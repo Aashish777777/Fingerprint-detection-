@@ -1,0 +1,11 @@
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.fingerprint-icon {
+  font-size: 80px;
+  color: #1976d2;
+}
